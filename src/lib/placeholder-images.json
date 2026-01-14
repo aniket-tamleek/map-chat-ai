@@ -1,0 +1,112 @@
+{
+  "placeholderImages": [
+    {
+      "id": "prop1-img1",
+      "description": "Modern living room with a view",
+      "imageUrl": "https://images.unsplash.com/photo-1628744876525-f2678d8af47f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBsaXZpbmdyb29tfGVufDB8fHx8MTc2NDc2MjY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern livingroom"
+    },
+    {
+      "id": "prop1-img2",
+      "description": "Spacious kitchen with island",
+      "imageUrl": "https://images.unsplash.com/photo-1758240689297-d8613ca753f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcGFjaW91cyUyMGtpdGNoZW58ZW58MHx8fHwxNzY0NzYyNjk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spacious kitchen"
+    },
+    {
+      "id": "prop1-img3",
+      "description": "Master bedroom with en-suite",
+      "imageUrl": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYXN0ZXIlMjBiZWRyb29tfGVufDB8fHx8MTc2NDczMzA1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "master bedroom"
+    },
+    {
+      "id": "prop2-img1",
+      "description": "Cozy apartment living area",
+      "imageUrl": "https://images.unsplash.com/photo-1689913793549-564c93fbecef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y296eSUyMGFwYXJ0bWVudHxlbnwwfHx8fDE3NjQ3NjI2OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy apartment"
+    },
+    {
+      "id": "prop2-img2",
+      "description": "Compact and efficient kitchen",
+      "imageUrl": "https://images.unsplash.com/photo-1657084031100-6925483d8a7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29tcGFjdCUyMGtpdGNoZW58ZW58MHx8fHwxNzY0NzYyNjk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "compact kitchen"
+    },
+    {
+      "id": "prop2-img3",
+      "description": "City view from the balcony",
+      "imageUrl": "https://images.unsplash.com/photo-1494054457339-2022c634b1ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaXR5JTIwdmlld3xlbnwwfHx8fDE3NjQ2NjE2NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city view"
+    },
+    {
+      "id": "prop3-img1",
+      "description": "Suburban house exterior",
+      "imageUrl": "https://images.unsplash.com/photo-1721149122657-7b5440f39160?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdWJ1cmJhbiUyMGhvdXNlfGVufDB8fHx8MTc2NDc2MjY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "suburban house"
+    },
+    {
+      "id": "prop3-img2",
+      "description": "Family room with fireplace",
+      "imageUrl": "https://images.unsplash.com/photo-1713453321322-28ef26986cc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmYW1pbHklMjByb29tfGVufDB8fHx8MTc2NDc2MjY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "family room"
+    },
+    {
+      "id": "prop3-img3",
+      "description": "Backyard with patio",
+      "imageUrl": "https://images.unsplash.com/photo-1602860739945-9a61573cd62d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWNreWFyZCUyMHBhdGlvfGVufDB8fHx8MTc2NDczMjM5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "backyard patio"
+    },
+    {
+      "id": "prop4-img1",
+      "description": "Luxury condo living space",
+      "imageUrl": "https://images.unsplash.com/photo-1610879485443-c472257793d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsdXh1cnklMjBjb25kb3xlbnwwfHx8fDE3NjQ3MDQwNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury condo"
+    },
+    {
+      "id": "prop4-img2",
+      "description": "Rooftop pool and deck",
+      "imageUrl": "https://images.unsplash.com/photo-1707619767504-738d751bfc9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyb29mdG9wJTIwcG9vbHxlbnwwfHx8fDE3NjQ3NjI2OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rooftop pool"
+    },
+    {
+      "id": "prop4-img3",
+      "description": "Modern bathroom with walk-in shower",
+      "imageUrl": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBiYXRocm9vbXxlbnwwfHx8fDE3NjQ3NTY1MDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern bathroom"
+    },
+    {
+      "id": "prop5-img1",
+      "description": "Open concept apartment",
+      "imageUrl": "https://images.unsplash.com/photo-1678969332233-98ae21e515d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxvcGVuJTIwY29uY2VwdHxlbnwwfHx8fDE3NjQ3NjI2OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "open concept"
+    },
+    {
+      "id": "prop5-img2",
+      "description": "Bedroom with large window",
+      "imageUrl": "https://images.unsplash.com/photo-1569803856743-4c36a6281f87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiZWRyb29tJTIwd2luZG93fGVufDB8fHx8MTc2NDczNzA5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bedroom window"
+    },
+    {
+      "id": "prop5-img3",
+      "description": "Minimalist dining area",
+      "imageUrl": "https://images.unsplash.com/photo-1656403002413-2ac6137237d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtaW5pbWFsaXN0JTIwZGluaW5nfGVufDB8fHx8MTc2NDc2MjY5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist dining"
+    },
+    {
+      "id": "prop6-img1",
+      "description": "Charming house with a porch",
+      "imageUrl": "https://images.unsplash.com/photo-1747125056944-ce348bca46a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaGFybWluZyUyMGhvdXNlfGVufDB8fHx8MTc2NDczNzA5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "charming house"
+    },
+    {
+      "id": "prop6-img2",
+      "description": "Kitchen with breakfast nook",
+      "imageUrl": "https://images.unsplash.com/photo-1754348857943-775cb1af03bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8a2l0Y2hlbiUyMG5vb2t8ZW58MHx8fHwxNzY0NzYyNjk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kitchen nook"
+    },
+    {
+      "id": "prop6-img3",
+      "description": "Landscaped front yard",
+      "imageUrl": "https://images.unsplash.com/photo-1572534382957-f16792f46259?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsYW5kc2NhcGVkJTIweWFyZHxlbnwwfHx8fDE3NjQ3NjI2OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "landscaped yard"
+    }
+  ]
+}
